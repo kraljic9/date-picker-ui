@@ -1,0 +1,75 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+}
+
+.container {
+  border: 1px solid;
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  top: 40%;
+  width: 20%;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* Calender input elements */
+#calender-input {
+  border: 1px solid blue;
+  display: flex;
+}
+
+#calender-select {
+  width: 90%;
+}
+
+#calender-icon-btn {
+  width: 10%;
+  padding: 10px;
+}
+
+/* Calender body elements */
+
+#calender-body {
+  border: 1px solid red;
+}
+
+#select-year {
+  display: flex;
+  justify-content: space-between;
+  padding: 5px;
+}
+
+#days-container {
+  display: flex;
+}
+
+.day-top {
+  flex: 1;
+  border: 1px solid red;
+  text-align: center;
+}
+
+#calender-body-top {
+  border: 1px solid green;
+}
+
+#calender-body-bottom {
+  border: 1px solid purple;
+}
+
+#calender-body-bottom {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+}
+
+.day-box {
+  border: 1px solid;
+}
