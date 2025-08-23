@@ -9,7 +9,6 @@ body {
 }
 
 .container {
-  border: 1px solid;
   position: absolute;
   left: 50%;
   transform: translateX(-50%);
@@ -20,10 +19,24 @@ body {
   gap: 10px;
 }
 
+#calender-input {
+  border: 2px solid black;
+}
+
 /* Calender input elements */
 #calender-input {
-  border: 1px solid blue;
   display: flex;
+}
+
+#calender-select::placeholder {
+  color: black;
+  padding: 5px;
+}
+
+.material-symbols-outlined {
+  margin: 0;
+  padding: 0;
+  color: white;
 }
 
 #calender-select {
@@ -31,38 +44,38 @@ body {
 }
 
 #calender-icon-btn {
-  width: 10%;
+  width: 20%;
   padding: 10px;
+  display: flex;
+  justify-content: center;
+  background-color: rgb(25, 121, 216);
+  border: none;
+  border-left: 2px solid black;
 }
 
 /* Calender body elements */
 
 #calender-body {
-  border: 1px solid red;
+  border: 2px solid black;
 }
 
 #select-year {
   display: flex;
   justify-content: space-between;
   padding: 5px;
+  background-color: rgb(25, 121, 216);
+  color: white;
 }
 
 #days-container {
   display: flex;
+  color: rgb(25, 121, 216);
+  font-weight: bold;
 }
 
 .day-top {
   flex: 1;
-  border: 1px solid red;
   text-align: center;
-}
-
-#calender-body-top {
-  border: 1px solid green;
-}
-
-#calender-body-bottom {
-  border: 1px solid purple;
 }
 
 #calender-body-bottom {
@@ -72,4 +85,7 @@ body {
 
 .day-box {
   border: 1px solid;
+  color: rgb(25, 121, 216);
+  border: 1px solid black;
+  text-align: center;
 }
